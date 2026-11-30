@@ -168,14 +168,14 @@ Real-time chat platform built using Socket.io
 | 👥 Followers | **7** |
 | ⭐ Total Stars | **6** |
 | 🍴 Total Forks | **0** |
-| 🟩 Total Contributions (this year) | **1153** |
+| 🟩 Total Contributions (this year) | **1154** |
 
 ### 🔥 Contribution Streak *(full year via GraphQL)*
 
 | 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
 |:-----------------:|:-----------------:|:--------------------:|
-| **0 days** | **67 days** | **170** |
-| N/A → N/A | 04/28 → 07/03 | this year |
+| **1 days** | **67 days** | **171** |
+| 11/30 → 11/30 | 04/28 → 07/03 | this year |
 
 ### 🗂️ Top Languages
 
@@ -185,7 +185,7 @@ Real-time chat platform built using Socket.io
 `Python        ` █░░░░░░░░░░░░░░░░░░░ 4%
 `Java          ` █░░░░░░░░░░░░░░░░░░░ 4%
 
-> ⏱️ *Auto-updated: Mon, 30 Nov 2026 05:53:12 GMT*
+> ⏱️ *Auto-updated: Mon, 30 Nov 2026 18:11:46 GMT*
 <!-- LIVE-STATS:END -->
 
 ---

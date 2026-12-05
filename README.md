@@ -174,8 +174,8 @@ Real-time chat platform built using Socket.io
 
 | 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
 |:-----------------:|:-----------------:|:--------------------:|
-| **2 days** | **67 days** | **173** |
-| 12/03 → 12/04 | 04/28 → 07/03 | this year |
+| **0 days** | **67 days** | **173** |
+| N/A → N/A | 04/28 → 07/03 | this year |
 
 ### 🗂️ Top Languages
 
@@ -185,7 +185,7 @@ Real-time chat platform built using Socket.io
 `Python        ` █░░░░░░░░░░░░░░░░░░░ 4%
 `Java          ` █░░░░░░░░░░░░░░░░░░░ 4%
 
-> ⏱️ *Auto-updated: Sat, 05 Dec 2026 15:07:01 GMT*
+> ⏱️ *Auto-updated: Sat, 05 Dec 2026 23:45:43 GMT*
 <!-- LIVE-STATS:END -->
 
 ---

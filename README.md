@@ -164,28 +164,28 @@ Real-time chat platform built using Socket.io
 <!-- LIVE-STATS:START -->
 | Metric | Value |
 |--------|-------|
-| 📦 Public Repos | **28** |
+| 📦 Public Repos | **29** |
 | 👥 Followers | **7** |
 | ⭐ Total Stars | **6** |
 | 🍴 Total Forks | **0** |
-| 🟩 Total Contributions (this year) | **1161** |
+| 🟩 Total Contributions (this year) | **1164** |
 
 ### 🔥 Contribution Streak *(full year via GraphQL)*
 
 | 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
 |:-----------------:|:-----------------:|:--------------------:|
-| **0 days** | **67 days** | **173** |
-| N/A → N/A | 04/28 → 07/03 | this year |
+| **1 days** | **67 days** | **174** |
+| 12/09 → 12/09 | 04/28 → 07/03 | this year |
 
 ### 🗂️ Top Languages
 
-`JavaScript    ` ██████████████░░░░░░ 69%
-`HTML          ` ██░░░░░░░░░░░░░░░░░░ 12%
-`TypeScript    ` ██░░░░░░░░░░░░░░░░░░ 8%
+`JavaScript    ` ██████████████░░░░░░ 70%
+`HTML          ` ██░░░░░░░░░░░░░░░░░░ 11%
+`TypeScript    ` █░░░░░░░░░░░░░░░░░░░ 7%
 `Python        ` █░░░░░░░░░░░░░░░░░░░ 4%
 `Java          ` █░░░░░░░░░░░░░░░░░░░ 4%
 
-> ⏱️ *Auto-updated: Wed, 09 Dec 2026 09:17:35 GMT*
+> ⏱️ *Auto-updated: Thu, 10 Dec 2026 02:15:12 GMT*
 <!-- LIVE-STATS:END -->
 
 ---

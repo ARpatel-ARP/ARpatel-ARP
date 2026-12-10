@@ -225,3 +225,33 @@ EduSkills | AICTE | Oct–Dec 2025
 Building • Learning • Shipping 🚀
 
 </div>
+
+
+## 📊 Live GitHub Stats
+
+<!-- LIVE-STATS:START -->
+| Metric | Value |
+|--------|-------|
+| 📦 Public Repos | **29** |
+| 👥 Followers | **7** |
+| ⭐ Total Stars | **6** |
+| 🍴 Total Forks | **0** |
+| 🟩 Total Contributions (this year) | **1168** |
+
+### 🔥 Contribution Streak *(full year via GraphQL)*
+
+| 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
+|:-----------------:|:-----------------:|:--------------------:|
+| **2 days** | **67 days** | **175** |
+| 12/09 → 12/10 | 04/28 → 07/03 | this year |
+
+### 🗂️ Top Languages
+
+`JavaScript    ` ██████████████░░░░░░ 70%
+`HTML          ` ██░░░░░░░░░░░░░░░░░░ 11%
+`TypeScript    ` █░░░░░░░░░░░░░░░░░░░ 7%
+`Python        ` █░░░░░░░░░░░░░░░░░░░ 4%
+`Java          ` █░░░░░░░░░░░░░░░░░░░ 4%
+
+> ⏱️ *Auto-updated: Thu, 10 Dec 2026 10:39:37 GMT*
+<!-- LIVE-STATS:END -->

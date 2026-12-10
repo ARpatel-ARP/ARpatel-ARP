@@ -159,24 +159,6 @@ Real-time chat platform built using Socket.io
 
 ---
 
-# ⚡ Live Developer Snapshot
-
-<!-- LIVE-STATS:START -->
-| Metric | Value |
-|--------|-------|
-| 📦 Public Repos | **29** |
-| 👥 Followers | **7** |
-| ⭐ Total Stars | **6** |
-| 🍴 Total Forks | **0** |
-| 🟩 Total Contributions (this year) | **1164** |
-
-### 🔥 Contribution Streak *(full year via GraphQL)*
-
-| 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
-|:-----------------:|:-----------------:|:--------------------:|
-| **1 days** | **67 days** | **174** |
-| 12/09 → 12/09 | 04/28 → 07/03 | this year |
-
 ### 🗂️ Top Languages
 
 `JavaScript    ` ██████████████░░░░░░ 70%
@@ -187,36 +169,6 @@ Real-time chat platform built using Socket.io
 
 > ⏱️ *Auto-updated: Thu, 10 Dec 2026 02:15:12 GMT*
 <!-- LIVE-STATS:END -->
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ARpatel-ARP&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ARpatel-ARP&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
 
 ---
 

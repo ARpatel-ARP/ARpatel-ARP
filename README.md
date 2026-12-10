@@ -236,6 +236,92 @@ Building • Learning • Shipping 🚀
 | 👥 Followers | **7** |
 | ⭐ Total Stars | **6** |
 | 🍴 Total Forks | **0** |
+| 🟩 Total Contributions (this year) | **1167** |
+
+### 🔥 Contribution Streak *(full year via GraphQL)*
+
+| 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
+|:-----------------:|:-----------------:|:--------------------:|
+| **2 days** | **67 days** | **175** |
+| 12/09 → 12/10 | 04/28 → 07/03 | this year |
+
+### 🗂️ Top Languages
+
+`JavaScript    ` ██████████████░░░░░░ 70%
+`HTML          ` ██░░░░░░░░░░░░░░░░░░ 11%
+`TypeScript    ` █░░░░░░░░░░░░░░░░░░░ 7%
+`Python        ` █░░░░░░░░░░░░░░░░░░░ 4%
+`Java          ` █░░░░░░░░░░░░░░░░░░░ 4%
+
+> ⏱️ *Auto-updated: Thu, 10 Dec 2026 10:37:10 GMT*
+<!-- LIVE-STATS:END -->
+
+---
+
+# 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Ankit_Raut/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/profile/rautan9k6d">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 🏅 Certifications
+
+<a href="https://drive.google.com/file/d/1KPZ5wO6w0lRUUunPzbwIWrmFX9WG_YXQ/view">
+### NIC (National Informatics Center ) MERN stack Internship</a>
+
+MERN Full Stack | NIC - CCC | Aug - Oct 2026
+
+<a href="https://drive.google.com/file/d/1J10NqWET2t9n4P3WG98M0tpdQA93jf9_/view">
+### Google AI-ML Virtual Internship</a>
+
+EduSkills | AICTE | Oct–Dec 2025
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="mailto:rautanky407@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ankit-raut-4a6900312/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⭐ If you like my projects, consider starring them!
+
+Building • Learning • Shipping 🚀
+
+</div>
+
+
+## 📊 Live GitHub Stats
+
+<!-- LIVE-STATS:START -->
+| Metric | Value |
+|--------|-------|
+| 📦 Public Repos | **29** |
+| 👥 Followers | **7** |
+| ⭐ Total Stars | **6** |
+| 🍴 Total Forks | **0** |
 | 🟩 Total Contributions (this year) | **1166** |
 
 ### 🔥 Contribution Streak *(full year via GraphQL)*

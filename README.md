@@ -190,6 +190,11 @@ Real-time chat platform built using Socket.io
 
 # 🏅 Certifications
 
+<a href="https://drive.google.com/file/d/1KPZ5wO6w0lRUUunPzbwIWrmFX9WG_YXQ/view">
+### NIC (National Informatics Center ) MERN stack Internship</a>
+
+MERN Full Stack | NIC - CCC | Aug - Oct 2026
+
 <a href="https://drive.google.com/file/d/1J10NqWET2t9n4P3WG98M0tpdQA93jf9_/view">
 ### Google AI-ML Virtual Internship</a>
 
